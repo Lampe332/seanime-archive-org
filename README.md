@@ -59,3 +59,7 @@ All runs went through Seanime's extension playground and its real torrent search
 ## Notes
 
 The extension only uses archive.org's public search and download URLs and hosts nothing. Please keep in mind that what you download is whatever someone uploaded there.
+
+## License
+
+[GPL-3.0](LICENSE). The type file `anime-torrent-provider.d.ts` comes from [Seanime](https://github.com/5rahim/seanime), which uses the same license.
